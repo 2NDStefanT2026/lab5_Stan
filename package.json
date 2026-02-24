@@ -1,0 +1,25 @@
+{
+  "name": "lab5_stan",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2NDStefanT2026/lab5_Stan.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/2NDStefanT2026/lab5_Stan/issues"
+  },
+  "homepage": "https://github.com/2NDStefanT2026/lab5_Stan#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
